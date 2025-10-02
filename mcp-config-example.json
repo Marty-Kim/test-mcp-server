@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "test-server": {
+      "command": "python3",
+      "args": [
+        "/Users/ntoday/test-mcp-server/server.py"
+      ]
+    }
+  }
+}
+
